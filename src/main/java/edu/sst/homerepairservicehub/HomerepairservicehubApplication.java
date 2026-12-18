@@ -4,10 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class HomerepairservicehubApplication {
+public class HomeRepairServiceHubApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(HomerepairservicehubApplication.class, args);
+		SpringApplication.run(HomeRepairServiceHubApplication.class, args);
 	}
 
 }
